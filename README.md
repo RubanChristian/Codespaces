@@ -1,4 +1,4 @@
-# GitHub Codespaces ♥️ Preact
+# GitHub Codespaces
 
 [Try Preact in a codespace](https://github.com/codespaces/new?template=preact)
 
